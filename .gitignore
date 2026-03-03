@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Node
+node_modules/
+.next/
+
+# Env
+.env
+.env.local
+*.env.local
+
+# Storage
+backend/app/storage/uploads/*
+backend/app/storage/jobs.db
